@@ -1,6 +1,6 @@
 {
-  "name": "Blessing",
-  "short_name": "Blessing",
+  "name": "아모르베베",
+  "short_name": "아모르베베",
   "lang": "ko",
   "start_url": ".",
   "scope": ".",
@@ -23,5 +23,5 @@
     }
   ],
   "id": "/blessing-app/",
-  "description": "임신 준비부터 육아까지, Blessing"
+  "description": "임신 준비부터 육아까지, 아모르베베"
 }
